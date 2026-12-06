@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 6" width="1200" height="6">
+  <defs>
+    <linearGradient id="fadeRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090909" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#87776C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#090909" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="120" y="2.5" width="960" height="1" fill="url(#fadeRule)"/>
+</svg>
