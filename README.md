@@ -10,6 +10,10 @@
 
 <br>
 
+<img src="github/disasm.svg" width="100%" alt="Disassembly listing: allocate a buffer with VirtualAlloc, decrypt the second stage and hand off to the unpacked code.">
+
+<br>
+
 <a href="https://gov.org.ly">
   <img src="github/footer.svg" width="100%" alt="Most of my work stays private. Reach me on Discord (0psk) or through gov.org.ly.">
 </a>
