@@ -5,7 +5,7 @@
 
 <img src="assets/about.png" width="100%" alt="About me">
 
-<p>I’m <strong>bozo</strong>, part of <a href="https://vexon.team/">Vexon</a>. I work on software security, mostly by taking programs apart.</p>
+<p>I’m <strong>bozo</strong>, part of <a href="https://vexon.team">Vexon</a>. I work on software security, mostly by taking programs apart.</p>
 
 <p><strong>Malware analysis</strong><br>I inspect PE and ELF files, unpack samples and monitor API calls to see what changes when a program runs.</p>
 
@@ -18,4 +18,4 @@
 
 <img src="assets/activity.svg" width="100%" alt="">
 
-<p align="center"><a href="https://www.gov.org.ly/">gov.org.ly</a> &nbsp; · &nbsp; Discord <code>0psk</code> &nbsp; · &nbsp; <a href="https://vexon.team/">Vexon</a></p>
+<p align="center"><a href="https://www.gov.org.ly">gov.org.ly</a> &nbsp; · &nbsp; Discord <code>0psk</code> &nbsp; · &nbsp; <a href="https://vexon.team">Vexon</a></p>
