@@ -14,7 +14,7 @@
 <p><em>Most of my tools and research stay in private repositories.</em></p>
 
 <p><img src="assets/tools.png" width="100%" alt="Languages and runtime"><br>
-<img src="assets/stack.png" width="100%" alt="C++, C#, Python, Node.js"></p>
+<img src="assets/stack.png" width="100%" alt="C++ , C# , Python , Node.js"></p>
 
 <img src="assets/activity.svg" width="100%" alt="">
 
