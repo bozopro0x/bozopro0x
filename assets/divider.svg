@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="28" viewBox="0 0 680 28" fill="none">
+  <!-- Warm antique pewter & ivory Victorian scrollwork divider -->
+  <line x1="80" y1="14" x2="286" y2="14" stroke="#3A3835" stroke-width="1"/>
+  <circle cx="293" cy="14" r="1.4" fill="#8E8A84"/>
+
+  <path d="M304 14 Q316 6 326 14 Q316 22 304 14 Z" stroke="#706C66" stroke-width="1" fill="none"/>
+  <path d="M340 5 L342.5 11.5 L349 14 L342.5 16.5 L340 23 L337.5 16.5 L331 14 L337.5 11.5 Z" fill="#DCD8D0"/>
+  <path d="M376 14 Q364 6 354 14 Q364 22 376 14 Z" stroke="#706C66" stroke-width="1" fill="none"/>
+
+  <circle cx="387" cy="14" r="1.4" fill="#8E8A84"/>
+  <line x1="394" y1="14" x2="600" y2="14" stroke="#3A3835" stroke-width="1"/>
+</svg>
