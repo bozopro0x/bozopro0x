@@ -5,10 +5,10 @@ import urllib.request
 token = os.environ["GITHUB_TOKEN"]
 login = os.environ.get("GITHUB_REPOSITORY_OWNER", "bozopro0x")
 
-query = {"query": f'{ user(login: "{login}") { contributionsCollection { contributionCalendar { weeks { contributionDays { date contributionCount weekday } } } } } }'}
+query_str = "{ user(login: \"" + login + "\") { contributionsCollection { contributionCalendar { weeks { contributionDays { date contributionCount weekday } } } } } }"
 req = urllib.request.Request(
     "https://api.github.com/graphql",
-    data=json.dumps(query).encode("utf-8"),
+    data=json.dumps({"query": query_str}).encode("utf-8"),
     headers={"Authorization": "bearer " + token, "User-Agent": "heatmap-gen", "Content-Type": "application/json"},
     method="POST",
 )
