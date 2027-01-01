@@ -26,7 +26,7 @@ reverse engineering · software protection · binary analysis
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
-  <img alt="coding stats" src="assets/contrib-light.svg" width="100%">
+  <img alt="GitHub contributions for the last year" src="assets/contrib-light.svg" width="100%">
 </picture>
 
 ---
