@@ -21,11 +21,11 @@ def render(dark):
     width = left + len(weeks) * step + 10
     height = top + 7 * step + 28
     if dark:
-        bg, border, text = "#0d1117", "#21262d", "#8b949e"
-        palette = ["#161b22", "#26466d", "#4575a8", "#7fb3e6", "#ffffff"]
+        bg, border, text = "#080808", "#26211b", "#9c907e"
+        palette = ["#161514", "#4a3c2a", "#8c6d46", "#cbbba0", "#f3ead8"]
     else:
-        bg, border, text = "#ffffff", "#d0d7de", "#57606a"
-        palette = ["#ebedf0", "#9ecae1", "#4292c6", "#2171b5", "#08306b"]
+        bg, border, text = "#f7f2e7", "#dcd2c0", "#5c5244"
+        palette = ["#ebe3d3", "#cbbba0", "#9c7a4c", "#5e4628", "#161412"]
     max_c = max((d["contributionCount"] for w in weeks for d in w["contributionDays"]), default=1)
     max_c = max(max_c, 1)
 
