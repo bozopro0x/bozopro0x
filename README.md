@@ -1,3 +1,36 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/page-dark.svg?v=3"><img src="assets/page-light.svg?v=3" width="840" alt="bozo, part of Vexon. On taking programs apart: software security, malware analysis of PE and ELF binaries, unpacking samples, monitoring API calls, and reverse engineering with IDA Pro, Ghidra and Binary Ninja. Most tools and research remain in private repositories."></picture></p>
+# bozo
 
-<p align="center"><a href="https://vexon.team">vexon.team</a> &nbsp;·&nbsp; discord <code>0psk</code> &nbsp;·&nbsp; <a href="https://www.gov.org.ly">gov.org.ly</a></p>
+reverse engineering · software protection · binary analysis
+
+`rust` / `c++` / `c#` / `x86-64` / `pe` / `elf` / `llvm`
+
+---
+
+### work
+
+[**FerrumLLVM**](https://github.com/bozopro0x/FerrumLLVM) — llvm ir obfuscation, encrypted bytecode vm, authenticated asset shield, and pe64 protection suite for rust
+
+[**Fyb-obfuscation**](https://github.com/bozopro0x/Fyb-obfuscation) — c++17 compile-time software protection framework and post-link pe32/pe32+ binary hardener for windows
+
+[**BinggerProtector**](https://github.com/bozopro0x/BinggerProtector) — .net assembly obfuscator built on dnlib with chacha20-poly1305 string encryption, control-flow flattening, and integrity checks
+
+---
+
+### focus
+
+> part of [Vexon](https://vexon.team) — taking binaries apart, defeating static and dynamic analysis, and building compiler-level protection tooling across llvm, pe/coff, and native runtimes.
+
+---
+
+### coding stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
+  <img alt="coding stats" src="assets/contrib-light.svg" width="100%">
+</picture>
+
+---
+
+### profile
+
+[vexon.team](https://vexon.team) · [gov.org.ly](https://www.gov.org.ly) · discord `0psk`
