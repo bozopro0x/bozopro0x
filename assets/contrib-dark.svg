@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="829" height="258" viewBox="0 0 829 258" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contributions</title>
-<desc id="desc">58 contributions in the last year, shown in a weekly calendar.</desc>
+<desc id="desc">59 contributions in the last year, shown in a weekly calendar.</desc>
 <defs>
 <radialGradient id="surface" cx="88%" cy="0%" r="85%">
 <stop stop-color="#252019"/>
@@ -13,7 +13,7 @@
 <rect x=".5" y=".5" width="828" height="257" rx="11" fill="url(#surface)" stroke="#40352b"/>
 <rect x="1" y="1" width="827" height="256" rx="10" fill="url(#hatch)"/>
 <text x="27" y="47" fill="#f4e8d7" font-family="Georgia,Times New Roman,serif" font-size="29">GitHub contributions</text>
-<text x="28" y="69" fill="#c1ae97" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12">58 contributions in the last year</text>
+<text x="28" y="69" fill="#c1ae97" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12">59 contributions in the last year</text>
 <g transform="translate(624 17)" aria-hidden="true">
 <g fill="none" stroke="#b18c5e" opacity=".73" stroke-linecap="round">
 <path d="M2 48C42 49 55 19 94 31S146 41 178 5M35 42C57 40 67 37 79 23M92 30C106 37 111 43 114 50M129 35Q151 29 152 17"/>
@@ -43,7 +43,7 @@
 <text x="52" y="142" text-anchor="end">Mon</text>
 <text x="52" y="170" text-anchor="end">Wed</text>
 <text x="52" y="198" text-anchor="end">Fri</text>
-<text x="28" y="243">Dec 28, 2025 &#8211; Jan 1, 2027</text>
+<text x="28" y="243">Dec 28, 2025 &#8211; Jan 2, 2027</text>
 <text x="664" y="243">Less</text>
 <text x="802" y="243" text-anchor="end">More</text>
 </g>
@@ -416,7 +416,8 @@
 <rect x="790" y="147" width="11" height="11" rx="2" fill="#211c18"><title>2026-12-29: 0 contributions</title></rect>
 <rect x="790" y="161" width="11" height="11" rx="2" fill="#211c18"><title>2026-12-30: 0 contributions</title></rect>
 <rect x="790" y="175" width="11" height="11" rx="2" fill="#211c18"><title>2026-12-31: 0 contributions</title></rect>
-<rect x="790" y="189" width="11" height="11" rx="2" fill="#94704b"><title>2027-01-01: 8 contributions</title></rect>
+<rect x="790" y="189" width="11" height="11" rx="2" fill="#c5a37c"><title>2027-01-01: 9 contributions</title></rect>
+<rect x="790" y="203" width="11" height="11" rx="2" fill="#211c18"><title>2027-01-02: 0 contributions</title></rect>
 <rect x="699" y="234" width="11" height="11" rx="2" fill="#211c18"/>
 <rect x="713" y="234" width="11" height="11" rx="2" fill="#62482f"/>
 <rect x="727" y="234" width="11" height="11" rx="2" fill="#94704b"/>
